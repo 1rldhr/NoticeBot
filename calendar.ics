@@ -1744,4 +1744,28 @@ DTEND;VALUE=DATE:20261127
 SUMMARY:[전체공지] 학사2026학년도 2학기 기말고사 시행 안내(부정행위 방지)
 DESCRIPTION:https://scatch.ssu.ac.kr/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad/?f&category&paged=1&slug=%EA%B5%90%EB%82%B4%EC%8B%9C%ED%97%98-%EB%B6%80%EC%A0%95%ED%96%89%EC%9C%84-%EA%B4%80%EB%A0%A8-%EC%95%88%EB%82%B4&keyword
 END:VEVENT
+BEGIN:VEVENT
+UID:https://scatch.ssu.ac.kr/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad/?f&category&paged=1&slug=%E2%98%85%E2%98%85%E2%98%85-2027%ED%95%99%EB%85%84%EB%8F%84-1%ED%95%99%EA%B8%B0-%EA%B5%90%EB%82%B4%EC%9E%A5%ED%95%99%EA%B8%88-1%EC%B0%A8-%EC%8B%A0%EC%B2%AD-%EC%95%88%EB%82%B4-%E2%98%85%E2%98%85&keyword
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261130
+SUMMARY:[전체공지] 장학★★★ 2027학년도 1학기 교내장학금 1차 신청 안내 ★★★
+DESCRIPTION:https://scatch.ssu.ac.kr/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad/?f&category&paged=1&slug=%E2%98%85%E2%98%85%E2%98%85-2027%ED%95%99%EB%85%84%EB%8F%84-1%ED%95%99%EA%B8%B0-%EA%B5%90%EB%82%B4%EC%9E%A5%ED%95%99%EA%B8%88-1%EC%B0%A8-%EC%8B%A0%EC%B2%AD-%EC%95%88%EB%82%B4-%E2%98%85%E2%98%85&keyword
+END:VEVENT
+BEGIN:VEVENT
+UID:https://scatch.ssu.ac.kr/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad/?f&category&paged=1&slug=2027%EB%85%84-%EC%9E%AC%ED%98%91%EC%84%B1%EB%AC%B8%ED%99%94%EC%9E%AC%EB%8B%A8-%EC%8B%A0%EA%B7%9C-%ED%98%91%EC%84%B1%EC%9E%A5%ED%95%99%EC%83%9D-%EC%84%A0%EB%B0%9C-%EC%95%88%EB%82%B4&keyword
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261130
+SUMMARY:[전체공지] 장학2027년 (재)협성문화재단 신규 협성장학생 선발 안내
+DESCRIPTION:https://scatch.ssu.ac.kr/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad/?f&category&paged=1&slug=2027%EB%85%84-%EC%9E%AC%ED%98%91%EC%84%B1%EB%AC%B8%ED%99%94%EC%9E%AC%EB%8B%A8-%EC%8B%A0%EA%B7%9C-%ED%98%91%EC%84%B1%EC%9E%A5%ED%95%99%EC%83%9D-%EC%84%A0%EB%B0%9C-%EC%95%88%EB%82%B4&keyword
+END:VEVENT
+BEGIN:VEVENT
+UID:https://scatch.ssu.ac.kr/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad/?f&category&paged=1&slug=%EA%B5%AD%EC%A0%9C%ED%8C%80-2027%ED%95%99%EB%85%84%EB%8F%84-1%ED%95%99%EA%B8%B0-sic-%EC%9A%B4%EC%98%81%EC%A7%84-%EB%AA%A8%EC%A7%91-%EC%95%88%EB%82%B4&keyword
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261130
+SUMMARY:[전체공지] 국제교류[국제팀] 2027학년도 1학기 Soongsil International Community (숭실국제커뮤니티) 운영진 모집 안내
+DESCRIPTION:https://scatch.ssu.ac.kr/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad/?f&category&paged=1&slug=%EA%B5%AD%EC%A0%9C%ED%8C%80-2027%ED%95%99%EB%85%84%EB%8F%84-1%ED%95%99%EA%B8%B0-sic-%EC%9A%B4%EC%98%81%EC%A7%84-%EB%AA%A8%EC%A7%91-%EC%95%88%EB%82%B4&keyword
+END:VEVENT
 END:VCALENDAR
