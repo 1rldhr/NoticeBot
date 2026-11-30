@@ -1768,4 +1768,12 @@ DTEND;VALUE=DATE:20261130
 SUMMARY:[전체공지] 국제교류[국제팀] 2027학년도 1학기 Soongsil International Community (숭실국제커뮤니티) 운영진 모집 안내
 DESCRIPTION:https://scatch.ssu.ac.kr/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad/?f&category&paged=1&slug=%EA%B5%AD%EC%A0%9C%ED%8C%80-2027%ED%95%99%EB%85%84%EB%8F%84-1%ED%95%99%EA%B8%B0-sic-%EC%9A%B4%EC%98%81%EC%A7%84-%EB%AA%A8%EC%A7%91-%EC%95%88%EB%82%B4&keyword
 END:VEVENT
+BEGIN:VEVENT
+UID:https://scatch.ssu.ac.kr/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad/?f&category&paged=1&slug=2026-%EA%B2%A8%EC%9A%B8%EA%B3%84%EC%A0%88%EC%A0%9C-1%EC%B0%A8-%ED%8F%90%EA%B0%95%EA%B3%BC%EB%AA%A9-%EC%95%88%EB%82%B4&keyword
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261130
+SUMMARY:[전체공지] 학사2026-겨울계절제 1차 폐강과목 안내
+DESCRIPTION:https://scatch.ssu.ac.kr/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad/?f&category&paged=1&slug=2026-%EA%B2%A8%EC%9A%B8%EA%B3%84%EC%A0%88%EC%A0%9C-1%EC%B0%A8-%ED%8F%90%EA%B0%95%EA%B3%BC%EB%AA%A9-%EC%95%88%EB%82%B4&keyword
+END:VEVENT
 END:VCALENDAR
