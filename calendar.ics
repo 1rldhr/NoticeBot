@@ -1936,4 +1936,28 @@ DTEND;VALUE=DATE:20261208
 SUMMARY:[전체공지] 장학2027학년도 소망교회 소망장학생 모집 안내
 DESCRIPTION:https://scatch.ssu.ac.kr/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad/?f&category&paged=1&slug=2027%ED%95%99%EB%85%84%EB%8F%84-%EC%86%8C%EB%A7%9D%EA%B5%90%ED%9A%8C-%EC%86%8C%EB%A7%9D%EC%9E%A5%ED%95%99%EC%83%9D-%EB%AA%A8%EC%A7%91-%EC%95%88%EB%82%B4&keyword
 END:VEVENT
+BEGIN:VEVENT
+UID:https://scatch.ssu.ac.kr/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad/?f&category&paged=1&slug=%EC%A4%91%EC%95%99%EB%8F%84%EC%84%9C%EA%B4%80-%ED%8C%A8%EC%8A%A4%ED%8A%B8-%EC%BA%A0%ED%8D%BC%EC%8A%A4-%EA%B2%A8%EC%9A%B8%EB%B0%A9%ED%95%99-%EB%AC%B4%EC%A0%9C%ED%95%9C-%EC%9D%B4&keyword
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261209
+SUMMARY:[전체공지] 비교과·행사[중앙도서관] 패스트 캠퍼스 ‘겨울방학’ 무제한 이러닝 수강생 모집(~12/16)
+DESCRIPTION:https://scatch.ssu.ac.kr/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad/?f&category&paged=1&slug=%EC%A4%91%EC%95%99%EB%8F%84%EC%84%9C%EA%B4%80-%ED%8C%A8%EC%8A%A4%ED%8A%B8-%EC%BA%A0%ED%8D%BC%EC%8A%A4-%EA%B2%A8%EC%9A%B8%EB%B0%A9%ED%95%99-%EB%AC%B4%EC%A0%9C%ED%95%9C-%EC%9D%B4&keyword
+END:VEVENT
+BEGIN:VEVENT
+UID:https://scatch.ssu.ac.kr/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad/?f&category&paged=1&slug=2027%ED%95%99%EB%85%84%EB%8F%84-%EB%8D%94-%EB%9D%BC%EC%9D%B4%ED%8A%B8-%ED%95%B8%EC%A6%88-%EC%A0%9C-8%EA%B8%B0-%ED%95%B8%EC%8F%98%EA%BF%88-%EC%9E%A5%ED%95%99%EC%83%9D-%EB%AA%A8%EC%A7%9127%EB%85%84-2&keyword
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261209
+SUMMARY:[전체공지] 장학2027학년도 더 라이트 핸즈 제 8기 핸쏘꿈 장학생 모집(~27년 2/5 금 14시)
+DESCRIPTION:https://scatch.ssu.ac.kr/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad/?f&category&paged=1&slug=2027%ED%95%99%EB%85%84%EB%8F%84-%EB%8D%94-%EB%9D%BC%EC%9D%B4%ED%8A%B8-%ED%95%B8%EC%A6%88-%EC%A0%9C-8%EA%B8%B0-%ED%95%B8%EC%8F%98%EA%BF%88-%EC%9E%A5%ED%95%99%EC%83%9D-%EB%AA%A8%EC%A7%9127%EB%85%84-2&keyword
+END:VEVENT
+BEGIN:VEVENT
+UID:https://scatch.ssu.ac.kr/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad/?f&category&paged=1&slug=%E2%98%85-2026%ED%95%99%EB%85%84%EB%8F%84-%EB%8F%99%EA%B3%84%EB%B0%A9%ED%95%99-%EA%B5%AD%EA%B0%80%EA%B7%BC%EB%A1%9C%EA%B5%90%EC%99%B8%EA%B7%BC%EB%A1%9C-%EC%84%A0%EB%B0%9C-%EA%B2%B0%EA%B3%BC&keyword
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261209
+SUMMARY:[전체공지] 장학★ 2026학년도 동계방학 국가근로(교외근로) 선발 결과 및 오리엔테이션 이수 안내
+DESCRIPTION:https://scatch.ssu.ac.kr/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad/?f&category&paged=1&slug=%E2%98%85-2026%ED%95%99%EB%85%84%EB%8F%84-%EB%8F%99%EA%B3%84%EB%B0%A9%ED%95%99-%EA%B5%AD%EA%B0%80%EA%B7%BC%EB%A1%9C%EA%B5%90%EC%99%B8%EA%B7%BC%EB%A1%9C-%EC%84%A0%EB%B0%9C-%EA%B2%B0%EA%B3%BC&keyword
+END:VEVENT
 END:VCALENDAR
