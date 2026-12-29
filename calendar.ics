@@ -2272,4 +2272,12 @@ DTEND;VALUE=DATE:20261228
 SUMMARY:[전체공지] 학사졸업 학점 변경 안내
 DESCRIPTION:https://scatch.ssu.ac.kr/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad/?f&category&paged=1&slug=%EC%A1%B8%EC%97%85-%ED%95%99%EC%A0%90-%EB%B3%80%EA%B2%BD-%EC%95%88%EB%82%B4&keyword
 END:VEVENT
+BEGIN:VEVENT
+UID:https://scatch.ssu.ac.kr/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad/?f&category&paged=1&slug=%EA%B5%90%EC%88%98%ED%95%99%EC%8A%B5%ED%98%81%EC%8B%A0%ED%8C%80-2026%ED%95%99%EB%85%84%EB%8F%84-%EB%8F%99%EA%B3%84%EB%B0%A9%ED%95%99-wake-up-%EC%9B%8C%ED%81%AC%EC%88%8D-%EC%B0%B8%EA%B0%80%EC%9E%90&keyword
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261229
+SUMMARY:[전체공지] 비교과·행사[교수학습혁신팀] 2026학년도 동계방학 WAKE UP 워크숍 참가자 모집 (~1/13)
+DESCRIPTION:https://scatch.ssu.ac.kr/%ea%b3%b5%ec%a7%80%ec%82%ac%ed%95%ad/?f&category&paged=1&slug=%EA%B5%90%EC%88%98%ED%95%99%EC%8A%B5%ED%98%81%EC%8B%A0%ED%8C%80-2026%ED%95%99%EB%85%84%EB%8F%84-%EB%8F%99%EA%B3%84%EB%B0%A9%ED%95%99-wake-up-%EC%9B%8C%ED%81%AC%EC%88%8D-%EC%B0%B8%EA%B0%80%EC%9E%90&keyword
+END:VEVENT
 END:VCALENDAR
